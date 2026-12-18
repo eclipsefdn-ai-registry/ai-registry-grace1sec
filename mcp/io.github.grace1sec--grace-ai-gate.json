@@ -1,0 +1,15 @@
+{
+  "serverId": "io.github.grace1sec/grace-ai-gate",
+  "date": "2026-12-18",
+  "selfPublished": true,
+  "metadata": {
+    "name": "GRACE1SEC — AI Digital Tollgate",
+    "description": "AI digital tollgate: pre-pay Korean fraud, gambling, phishing, medical-claim, YouTube checks, toll."
+  },
+  "config": {
+    "type": "streamable-http",
+    "url": "https://grace1sec.com/mcp",
+    "serverKey": "grace-ai-gate",
+    "notes": "No account and no key for the first 3 calls per (IP, agent_id). After that, send an external key (see https://grace1sec.com for issuance) as the x-grace-key header; OUT-gate clearance and ticket/receipt verification are always free. Reference decision aid, not a legal or safety guarantee."
+  }
+}
